@@ -77,3 +77,5 @@ std::string Hypergraph::to_string() const {
     }
     return out.str();
 }
+
+// TODO: BFS-наращивание
